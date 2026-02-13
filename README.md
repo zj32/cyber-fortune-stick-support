@@ -56,23 +56,4 @@ The app does not require an account. For details, see the Privacy section below 
 赛博抽籤 does not collect personal data for fortune drawing. No account or sign-in is required. Any data practices (e.g. analytics, if added later) will be described in the App Store privacy details and in an in-app or linked privacy policy.
 
 ---
-
-## Contact & Support
-
-If you have questions, feedback, or need help:
-
-- **Email:** [Your support email]
-- **App Store:** [Link to your app on the App Store]
-
-We aim to respond to support requests in a reasonable time. For bug reports, please include your device model and iOS version.
-
----
-
-## Links
-
-- [App Store — 赛博抽籤](Your App Store URL)
-- [Privacy Policy](Your privacy policy URL, if you have one)
-
----
-
 *Last updated: February 2025*
